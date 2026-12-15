@@ -11,3 +11,8 @@
 <p align="center">
 <img width="736" height="791" alt="1000020810" src="https://github.com/user-attachments/assets/d866d36c-2703-4266-8745-7a2ff53f86a1" />
 <h4 align="left">sun wukong yumeshipper. yes i know hed probably leave me for a peach. yes i still love him. yes i love every version of him especially the black myth: wukong one. yes i know thats a picture of "the chosen one" from black myth wukong. yes i love him too. yume dupes DNI/iwec
+
+<img width="1920" height="1200" alt="1000022901" src="https://github.com/user-
+  attachments/assets/6f703399-e71e-403d-8a7d-06b330fe6c45" />
+  black mail yyoyyoyoy
+
